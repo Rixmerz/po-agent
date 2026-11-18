@@ -1,0 +1,15 @@
+{
+  "name": "po-agent",
+  "owner": {
+    "name": "Rixmerz",
+    "url": "https://github.com/Rixmerz"
+  },
+  "plugins": [
+    {
+      "name": "po-agent",
+      "source": "./",
+      "description": "Product owner agent with topic skills and a product onboarding skill."
+    }
+  ],
+  "description": "Product owner agent for Claude Code: discovery, strategy, roadmaps, OKRs, metrics, delivery and stakeholder communication, adapted to your product."
+}
