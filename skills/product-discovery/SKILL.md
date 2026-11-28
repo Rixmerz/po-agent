@@ -17,7 +17,7 @@ This skill is the single home of the opportunity card, its status vocabulary, th
 
 ## 1. Agent procedures
 
-Read `product-context.md` first. If it is missing and you are interactive, ask at most three questions (product and users, current outcome or OKR, evidence sources); if delegated, state your assumptions and continue.
+Use `product-context.md` (injected at start; read it only if it is not in context). If it is missing and you are interactive, ask at most three questions (product and users, current outcome or OKR, evidence sources); if delegated, state your assumptions and continue.
 
 **A. Synthesize feedback**
 - Inputs: raw feedback files (support exports, survey comments, reviews, interview notes; in a repository, also issues); product-context.md: users, goals and metrics, evidence sources.
