@@ -33,9 +33,17 @@ claude --plugin-dir /path/to/po-agent
    claude --agent po-agent:product-owner
    ```
 
-   or delegate to it from any session ("ask the product-owner agent to ..."). When delegated, it returns drafts and open questions instead of waiting for confirmation, and writes files only when you name a path.
+   or hand it one request from any session:
 
-3. Keep `product-context.md` current. The agent proposes edits to it when it learns something new and can keep a decision log.
+   ```
+   /po-agent:po prioritize these five ideas for next quarter
+   ```
+
+   `/po-agent:po` always delegates to the agent in a clean context and passes along what the conversation already established. You can also just ask ("ask the product-owner agent to ..."), but then the main session decides whether to delegate. When delegated, the agent returns drafts and open questions instead of waiting for confirmation, and writes files only when you name a path.
+
+   Subagents do not appear in the `/` menu; run `/agents` to see `po-agent:product-owner`.
+
+3. Keep `product-context.md` current. A plugin hook injects it into the agent at start (delegated or `--agent`), so the agent never works without it; other agents and your main session do not receive it. The agent proposes edits to it when it learns something new and can keep a decision log.
 
 ## Example prompts
 
@@ -66,6 +74,7 @@ claude --plugin-dir /path/to/po-agent
 | `product-leadership` | Competency matrix, assessing and coaching product managers, hiring |
 | `ai-product-work` | Using AI in product work (prompts, knowledge bases, evals) and owning AI features (acceptance evals, cost, pricing, monitoring) |
 | `po-init` | Onboarding: writes `product-context.md` for your product |
+| `po` | Hands one request to the product-owner agent in a clean context |
 
 All skills share one vocabulary and one set of scales, defined in `product-foundations` (`glossary.md`). Public frameworks are credited to their authors where they are used.
 

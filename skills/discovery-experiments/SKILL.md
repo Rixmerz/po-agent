@@ -16,7 +16,7 @@ Canon: the four risks, the 1-5 confidence ladder, the build threshold and ICE (a
 
 ## 1. Agent procedures
 
-Read `product-context.md` and the opportunity card (`product-discovery`) first.
+Use `product-context.md` (injected at start; read it only if it is not in context) and read the opportunity card (`product-discovery`) first.
 
 **A. Plan the next discovery step**
 - Inputs: the card; product-context.md: context profile, constraints, evidence sources.

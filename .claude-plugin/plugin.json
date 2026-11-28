@@ -1,6 +1,6 @@
 {
   "name": "po-agent",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A product owner agent for Claude Code: discovery, strategy, roadmaps, OKRs, prioritization and AI product work, adapted to your product with /po-agent:po-init.",
   "license": "MIT",
   "keywords": [
